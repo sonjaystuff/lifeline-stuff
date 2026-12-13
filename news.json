@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-12-13",
+  "news": [
+    {
+      "id": "news-001",
+      "title": "Example news title here",
+      "description": "Example news description here.",
+      "category": "feature",
+      "date": "2026-12-13",
+      "author": "Development Team",
+      "priority": 1,
+      "isPinned": true,
+      "isPublished": true
+    }
+  ]
+}
