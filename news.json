@@ -1,16 +1,36 @@
 {
-  "version": 1,
-  "lastUpdated": "2026-12-13",
   "news": [
     {
       "id": "news-001",
-      "title": "Example news title here",
-      "description": "Example news description here.",
-      "category": "feature",
+      "title": "Realistic Age Restrictions Across Finance, Travel & Daily Life",
+      "description": "Enforced proper age requirements across both gameplay systems and UI controls so babies and minors can no longer buy municipal or sovereign bonds, file adult taxes, trade foreign currency, fly or relocate independently, join political parties, donate or volunteer in disaster relief, appraise or sell auction and heirloom items, adopt pets under age 5, or trigger adult relationship and shopping actions.",
+      "category": "bugfix",
       "date": "2026-12-13",
       "author": "Development Team",
       "priority": 1,
       "isPinned": true,
+      "isPublished": true
+    },
+    {
+      "id": "news-002",
+      "title": "Eliminated Event Repetition & Expanded Early Childhood Variety",
+      "description": "Removed forced fallback loops that caused the same events to repeat back-to-back on Daily, Weekly, and Monthly steps, locked one-time milestones to once per life across all time speeds, expanded recent event and title tracking, and added 21 new early-childhood (ages 0–5) daily, weekly, and monthly moments along with varied quiet-day notes.",
+      "category": "feature",
+      "date": "2026-12-13",
+      "author": "Development Team",
+      "priority": 2,
+      "isPinned": false,
+      "isPublished": true
+    },
+    {
+      "id": "news-003",
+      "title": "Time-Granularity Pacing & Event Scale Rebalance",
+      "description": "Realigned events to match their real-world pacing and financial impact—moving weekend overtime work to Weekly cadence and shifting major career and financial events (side hustles, layoffs, workplace credit theft, and tax refunds) back to Yearly cadence instead of firing monthly.",
+      "category": "bugfix",
+      "date": "2026-12-13",
+      "author": "Development Team",
+      "priority": 3,
+      "isPinned": false,
       "isPublished": true
     }
   ]
